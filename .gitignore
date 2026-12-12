@@ -1,0 +1,11 @@
+# Secrets & Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Keep sandbox_workspace folder tracked, but ignore temporary test files inside it
+sandbox_workspace/*
+!sandbox_workspace/.gitkeep
